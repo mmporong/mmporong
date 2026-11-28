@@ -55,8 +55,8 @@ Hardware integration, navigation and robot tasks, verified with real runs and si
 |---|---|
 | 📍 | Korea · completed the Physical AI program in Nov 2026; seeking robotics software integration, simulation and testing roles |
 | 🔧 | Hands-on: ROS 2, C++, Python, Linux, Cartographer, Nav2, MCAP, Gazebo, Isaac Sim, Isaac Lab, MuJoCo, OpenUSD, analytical IK, LeRobot / ACT |
-| 🧪 | Current work: AMR integration and operations; bimanual task execution; Isaac Sim assets and replay; Isaac Lab policy evaluation; MuJoCo manipulation and load analysis |
-| 📚 | Start here: [portfolio](https://mmporong-portfolio.vercel.app/) · [AMR code & evaluation](https://github.com/mmporong/jdamr_cube_ros) · [dual-arm robot](https://github.com/mmporong/bimanual-robot) · [Factory Ops Twin](https://github.com/mmporong/factory-ops-twin) · [USD review](https://github.com/mmporong/usd-scene-review) · [Go2 results](https://github.com/mmporong/isaac-walk-rl/blob/main/docs/RESULTS_SUMMARY.md) · [RB-Y1 simulation](https://github.com/mmporong/rby1-tray-lab) · [RL diagnostics](https://github.com/mmporong/rl-triage-agent) |
+| 🧪 | Current work: AMR integration and operations; bimanual task execution; Isaac Sim assets and replay; Isaac Lab policy evaluation; MuJoCo manipulation and load analysis; quadruped stair climbing and valve opening in MuJoCo; bimanual cable assembly in Isaac Sim |
+| 📚 | Start here: [portfolio](https://mmporong-portfolio.vercel.app/) · [AMR code & evaluation](https://github.com/mmporong/jdamr_cube_ros) · [dual-arm robot](https://github.com/mmporong/bimanual-robot) · [Factory Ops Twin](https://github.com/mmporong/factory-ops-twin) · [USD review](https://github.com/mmporong/usd-scene-review) · [Go2 results](https://github.com/mmporong/isaac-walk-rl/blob/main/docs/RESULTS_SUMMARY.md) · [RB-Y1 simulation](https://github.com/mmporong/rby1-tray-lab) · [RL diagnostics](https://github.com/mmporong/rl-triage-agent) · [RBQ stair valve](https://github.com/mmporong/rbq-ship-stair-valve-lab) · [RB-Y1 cable assembly](https://github.com/mmporong/rby1-cable-assembly-lab) |
 
 ---
 
