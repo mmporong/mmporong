@@ -20,7 +20,9 @@ Hardware integration, navigation and robot tasks, verified with real runs and si
   🤖 Unitree G1: simulated walking policy evaluation and Isaac Sim / ROS 2 Bridge execution.<br>
   🐾 [Isaac Lab / Go2](https://github.com/mmporong/isaac-walk-rl): four reward conditions × three seeds; command tracking and action variation supported the action-change penalty.<br>
   🦾 [RB-Y1 tray lab](https://github.com/mmporong/rby1-tray-lab): MuJoCo, head/wrist RGB-D and 20-joint IK; matched condition-and-seed runs improved 6/12 → 11/12 after a retreat-clearance revision, with motion-synced joint loads and section-based stress estimates.<br>
-  🔧 Merged: [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie/pull/324) · [rosbag2](https://github.com/ros2/rosbag2/pull/2519) · [Gz Rendering](https://github.com/gazebosim/gz-rendering/pull/1348) · [Navigation2](https://github.com/ros-navigation/navigation2/pull/6560)<br>
+  🪜 [RBQ ship stair valve lab](https://github.com/mmporong/rbq-ship-stair-valve-lab): MuJoCo; RBQ-10 with an RB1 arm climbs a 50° ship stair and opens a 10 N·m valve; the contact-feedback controller chosen with RL Triage Agent passed 24 of 32 unseen starts.<br>
+  🔌 RB-Y1 cable assembly: Isaac Sim; both arms pick a test connector pair with a 2 m physical cable and insert it in all nine table/assembly height cases.<br>
+  🔧 Merged: [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie/pull/324) · [rosbag2](https://github.com/ros2/rosbag2/pull/2519) · [Gz Rendering](https://github.com/gazebosim/gz-rendering/pull/1348) · [Navigation2](https://github.com/ros-navigation/navigation2/pull/6560) · [Webots](https://github.com/cyberbotics/webots/pull/7071) · [OMPL](https://github.com/ompl/ompl/pull/1480)<br>
   🏆 NVIDIA Korea Agentic AI Hackathon 2026: Final top 5 (Team Mollet), presented at NVIDIA AI Day Seoul 2026 on Nov 10 ([certificate](https://mmporong-portfolio.vercel.app/nvidia-award)). [RL Triage Agent](https://github.com/mmporong/rl-triage-agent): Isaac Lab, Nemotron, NeMo Agent Toolkit and OpenShell.<br>
   🕹️ Earlier work: four mobile games, 80 WebGL science simulations, cross-team behavior/data contracts; Python + Unity CLI cut build time ~80%.<br>
   🌱 Learning and experiment notes: [**hello, robot**](https://mmporong.github.io/robotics-garden/)
@@ -51,7 +53,7 @@ Hardware integration, navigation and robot tasks, verified with real runs and si
 
 | Topic | Details |
 |---|---|
-| 📍 | Korea · Physical AI program through 2026.11; seeking robotics software integration, simulation and testing roles |
+| 📍 | Korea · completed the Physical AI program in Nov 2026; seeking robotics software integration, simulation and testing roles |
 | 🔧 | Hands-on: ROS 2, C++, Python, Linux, Cartographer, Nav2, MCAP, Gazebo, Isaac Sim, Isaac Lab, MuJoCo, OpenUSD, analytical IK, LeRobot / ACT |
 | 🧪 | Current work: AMR integration and operations; bimanual task execution; Isaac Sim assets and replay; Isaac Lab policy evaluation; MuJoCo manipulation and load analysis |
 | 📚 | Start here: [portfolio](https://mmporong-portfolio.vercel.app/) · [AMR code & evaluation](https://github.com/mmporong/jdamr_cube_ros) · [dual-arm robot](https://github.com/mmporong/bimanual-robot) · [Factory Ops Twin](https://github.com/mmporong/factory-ops-twin) · [USD review](https://github.com/mmporong/usd-scene-review) · [Go2 results](https://github.com/mmporong/isaac-walk-rl/blob/main/docs/RESULTS_SUMMARY.md) · [RB-Y1 simulation](https://github.com/mmporong/rby1-tray-lab) · [RL diagnostics](https://github.com/mmporong/rl-triage-agent) |
